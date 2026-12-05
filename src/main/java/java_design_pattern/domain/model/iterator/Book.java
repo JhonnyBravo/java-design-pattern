@@ -1,3 +1,4 @@
+package java_design_pattern.domain.model.iterator;
 /**
  * 本を表すクラス。
  * UML: Book クラス、属性 name: String

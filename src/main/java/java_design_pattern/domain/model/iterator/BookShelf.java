@@ -1,6 +1,8 @@
+package java_design_pattern.domain.model.iterator;
 import java.util.Iterator;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
+import java_design_pattern.domain.component.iterator.BookShelfIterator;
 
 /**
  * 本棚。本の集合体（Aggregate の役割）。
