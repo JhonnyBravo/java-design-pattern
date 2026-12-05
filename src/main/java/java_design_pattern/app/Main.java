@@ -1,4 +1,7 @@
+package java_design_pattern.app;
 import java.util.Iterator;
+import java_design_pattern.domain.model.iterator.Book;
+import java_design_pattern.domain.model.iterator.BookShelf;
 
 /**
  * 動作確認用クラス。
