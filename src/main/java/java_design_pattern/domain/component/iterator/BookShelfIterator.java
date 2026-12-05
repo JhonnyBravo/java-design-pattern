@@ -1,5 +1,8 @@
+package java_design_pattern.domain.component.iterator;
 import java.util.Iterator;
 import java.util.NoSuchElementException;
+import java_design_pattern.domain.model.iterator.Book;
+import java_design_pattern.domain.model.iterator.BookShelf;
 
 /**
  * 本棚を順番にスキャンする走査役（Iterator の役割）。
