@@ -1,0 +1,13 @@
+.gradle/
+build/
+out/
+*.class
+
+.idea/
+*.iml
+
+# Eclipse（./gradlew eclipse で再生成できるため）
+.classpath
+.project
+.settings/
+bin/
