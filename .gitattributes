@@ -1,0 +1,6 @@
+# 改行コードをプラットフォーム間で統一する（Spotless の差分判定を安定させるため）
+*.java text eol=lf
+*.gradle text eol=lf
+*.properties text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
