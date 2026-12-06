@@ -29,10 +29,10 @@ public class BookShelfIterator implements Iterator<Book> {
    * 本棚に本が残っているかを真偽値で取得する。
    *
    * @return result
-   *         <ul>
-   *         <li>本棚に本が残っている場合: true を返す。</li>
-   *         <li>本棚に本が残っていない場合: false を返す。</li>
-   *         </ul>
+   *     <ul>
+   *       <li>本棚に本が残っている場合: true を返す。
+   *       <li>本棚に本が残っていない場合: false を返す。
+   *     </ul>
    */
   @Override
   public boolean hasNext() {
